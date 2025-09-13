@@ -24,9 +24,9 @@ Check out my live portfolio here:
 ---
 
 ## 📫 Connect With Me
-- ✉️ Email: **6531503191@lamduan.mfu.ac.th**  
-- 🔗 LinkedIn: [Thu Htet Swan Saung](https://www.linkedin.com/in/thu-htet-swan-saung-798178324/)  
-- 🐙 GitHub: [SayarGyi007-lab](https://github.com/SayarGyi007-lab/SayarGyi007-lab/)  
+-  Email: **6531503191@lamduan.mfu.ac.th**  
+-  LinkedIn: [Thu Htet Swan Saung](https://www.linkedin.com/in/thu-htet-swan-saung-798178324/)  
+-  GitHub: [SayarGyi007-lab](https://github.com/SayarGyi007-lab/SayarGyi007-lab/)  
 
 ---
 
